@@ -20,7 +20,7 @@ PREVIEW = Path("assets/avatar-preview.png")
 LADO = 800
 ANEL = 16             # espessura do anel em px (14 a 18)
 RESPIRO = 6           # espaço transparente entre o anel e a foto
-COR_ANEL = (60, 122, 117, 255)   # #3C7A75, aço da marca
+COR_ANEL = (37, 99, 235, 255)    # #2563EB, azul principal da marca
 SS = 4                # supersampling para bordas suaves
 
 
