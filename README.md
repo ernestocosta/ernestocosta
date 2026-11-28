@@ -12,7 +12,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-    <img src="./assets/terminal-light.svg" alt="Janela de terminal ernesto@belem com o comando neofetch. À esquerda, um desenho de rede com nós conectados e uma onda de sinal. À direita: Role Full Stack Developer; Company Hospital Beneficente Portuguesa do Pará; Location Belém, PA; Education Engenharia de Computação (CESUPA) e Pós Tech Full Stack (FIAP); Cert Cisco CCNAv7; Focus sistemas hospitalares integrados ao Oracle Soul MV; In prod 15+ sistemas em 6 setores; Frontend TypeScript, React, TanStack Start e Tailwind; Backend Node.js, Express, FastAPI e Prisma; Data PostgreSQL, Oracle e SQL Server; Infra Docker, Nginx, GitLab CI e Linux; Contact ernestocosta.com e costaernesto710@gmail.com. Abaixo, uma faixa com as cores do perfil.">
+    <img src="./assets/terminal-light.svg" alt="Janela de terminal ernesto@belem com o comando neofetch. À esquerda, um desenho de rede com nós conectados e uma onda de sinal. À direita: Role Full Stack Developer; Company Hospital Beneficente Portuguesa do Pará; Location Belém, PA; Education Engenharia de Computação (CESUPA) e Pós Tech Full Stack (FIAP); Cert Cisco CCNAv7; Focus sistemas hospitalares integrados ao Oracle Soul MV; In prod 15+ sistemas; Contact ernestocosta.com e costaernesto710@gmail.com. Abaixo, uma faixa com as cores do perfil.">
   </picture>
 </p>
 
@@ -27,11 +27,7 @@
 - **Education:** Eng. de Computação (CESUPA) · Pós Tech Full Stack (FIAP)
 - **Cert:** Cisco CCNAv7
 - **Focus:** Sistemas hospitalares integrados ao Oracle Soul MV
-- **In prod:** 15+ sistemas · 6 setores
-- **Frontend:** TypeScript · React · TanStack Start · Tailwind
-- **Backend:** Node.js · Express · FastAPI · Prisma
-- **Data:** PostgreSQL · Oracle · SQL Server
-- **Infra:** Docker · Nginx · GitLab CI · Linux
+- **In prod:** 15+ sistemas
 - **Contact:** [ernestocosta.com](https://ernestocosta.com) · [costaernesto710@gmail.com](mailto:costaernesto710@gmail.com)
 
 </details>
