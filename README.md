@@ -12,12 +12,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-    <img src="./assets/terminal-light.svg" alt="Janela de terminal com o comando neofetch. À esquerda, um desenho de rede com nós conectados e uma onda de sinal. À direita: Role Full Stack Developer; Company Hospital Beneficente Portuguesa do Pará; Location Belém, PA; Education Engenharia de Computação (CESUPA) e Pós Tech Full Stack (FIAP); Cert Cisco CCNAv7; Focus sistemas hospitalares integrados ao Oracle Soul MV; In prod 15+ sistemas em 6 setores; Frontend TypeScript, React, TanStack Start e Tailwind; Backend Node.js, Express, FastAPI e Prisma; Data PostgreSQL, Oracle e SQL Server; Infra Docker, Nginx, GitLab CI e Linux; Contact ernestocosta.com e costaernesto710@gmail.com.">
+    <img src="./assets/terminal-light.svg" alt="Janela de terminal ernesto@belem com o comando neofetch. À esquerda, um desenho de rede com nós conectados e uma onda de sinal. À direita: Role Full Stack Developer; Company Hospital Beneficente Portuguesa do Pará; Location Belém, PA; Education Engenharia de Computação (CESUPA) e Pós Tech Full Stack (FIAP); Cert Cisco CCNAv7; Focus sistemas hospitalares integrados ao Oracle Soul MV; In prod 15+ sistemas em 6 setores; Frontend TypeScript, React, TanStack Start e Tailwind; Backend Node.js, Express, FastAPI e Prisma; Data PostgreSQL, Oracle e SQL Server; Infra Docker, Nginx, GitLab CI e Linux; Contact ernestocosta.com e costaernesto710@gmail.com. Abaixo, uma faixa com as cores do perfil.">
   </picture>
 </p>
 
 <details>
 <summary>Versão em texto</summary>
+
+**ernesto@belem**
 
 - **Role:** Full Stack Developer
 - **Company:** Hospital Beneficente Portuguesa do Pará
@@ -46,7 +48,7 @@ Sou Full Stack Developer no Departamento de TI do **Hospital Beneficente Portugu
 |:--|:--|
 | **Interface** | <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" height="40" alt="Ícones de TypeScript, React, Vite e Tailwind CSS"><br><sub>TypeScript · React · TanStack Start · Vite · Tailwind</sub> |
 | **Serviços** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,prisma" height="40" alt="Ícones de Node.js, Express, Python, FastAPI e Prisma"><br><sub>Node.js · Express · Python · FastAPI · Prisma</sub> |
-| **Dados** | <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="Ícone do PostgreSQL"><br><sub>PostgreSQL · Oracle (Soul MV) · SQL Server</sub> |
+| **Dados** | <img src="./assets/stack-dados.svg" height="40" alt="Ícones de PostgreSQL, Oracle e SQL Server"><br><sub>PostgreSQL · Oracle (Soul MV) · SQL Server</sub> |
 | **Entrega** | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git" height="40" alt="Ícones de Docker, Nginx, Linux e Git"><br><sub>Docker · Nginx · Linux · Git · GitLab CI/CD</sub> |
 
 ### Sistemas hospitalares (HBP)
