@@ -1,33 +1,40 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=190&section=header&text=Ernesto%20Costa&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Bel%C3%A9m%2C%20PA&descAlignY=56&descSize=18" alt="Ernesto Costa" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Ernesto Brito Costa, Full Stack Developer. Sistemas hospitalares, Oracle Soul MV, Belém, PA.">
+</picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+no+Hospital+Beneficente+Portuguesa;Sistemas+hospitalares+em+produ%C3%A7%C3%A3o;TypeScript+%E2%80%A2+React+%E2%80%A2+Node+%E2%80%A2+PostgreSQL;Integra%C3%A7%C3%B5es+com+Oracle+Soul+MV;Docker+%E2%80%A2+FastAPI+%E2%80%A2+CI%2FCD" alt="Typing SVG" />
+  <a href="https://ernestocosta.com">Portfólio</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/ernestobritocosta">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:costaernesto710@gmail.com">E-mail</a>
 </p>
-
-<p align="center">
-  <a href="https://ernestocosta.com"><img src="https://img.shields.io/badge/Portf%C3%B3lio-ernestocosta.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/ernestobritocosta"><img src="https://img.shields.io/badge/LinkedIn-ernestobritocosta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:costaernesto710@gmail.com"><img src="https://img.shields.io/badge/Email-contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
 
 ### Sobre mim
 
-Engenheiro de Computação (CESUPA) e Full Stack Developer no **Departamento de TI do Hospital Beneficente Portuguesa do Pará**. Desenvolvo e mantenho sistemas internos usados todo dia por enfermagem, farmácia, NIR, oncologia e financeiro, quase sempre integrados ao **Oracle Soul MV**.
+Tiro do papel e da planilha as rotinas do **Hospital Beneficente Portuguesa do Pará** e entrego sistemas web em produção, ligados ao prontuário do hospital. Desenvolvo e mantenho sistemas internos usados todo dia por enfermagem, farmácia, NIR, oncologia e financeiro, quase sempre integrados ao **Oracle Soul MV**.
 
-- 🏥 Mais de 15 sistemas hospitalares em produção, do censo de leitos à emissão de NFS-e
-- 🔐 Autenticação integrada ao MV, RBAC, logs de auditoria e deploy com Docker + Nginx
-- 🎓 Pós Tech Full Stack Development (FIAP) • Cisco CCNAv7
-- 📍 Belém, PA
+- Mais de 15 sistemas hospitalares em produção, do censo de leitos à emissão de NFS-e
+- Autenticação integrada ao MV, RBAC, logs de auditoria e deploy com Docker + Nginx
+- Engenheiro de Computação (CESUPA) · Pós Tech Full Stack Development (FIAP) · Cisco CCNAv7
+- Belém, PA
+
+### Números
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impacto-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impacto.svg">
+  <img src="./assets/impacto.svg" width="100%" alt="15+ sistemas em produção; 6 setores atendidos; integração com Oracle Soul MV; deploy com Docker e Nginx.">
+</picture>
+
+<sub>15+ sistemas em produção · 6 setores atendidos · integração Oracle Soul MV · deploy com Docker + Nginx</sub>
 
 ### Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nodejs,express,prisma,python,fastapi,postgres,docker,nginx,linux,git&perline=7" alt="Stack" />
-</p>
+| Camada | Tecnologias |
+|:--|:--|
+| **Interface** | <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" height="40" alt="TypeScript, React, Vite e Tailwind CSS"><br><sub>TypeScript · React · TanStack Start · Vite · Tailwind</sub> |
+| **Serviços** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,prisma" height="40" alt="Node.js, Express, Python, FastAPI e Prisma"><br><sub>Node.js · Express · Python · FastAPI · Prisma</sub> |
+| **Dados** | <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL"><br><sub>PostgreSQL · Oracle (Soul MV)</sub> |
+| **Entrega** | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git" height="40" alt="Docker, Nginx, Linux e Git"><br><sub>Docker · Nginx · Linux · Git · GitLab CI/CD</sub> |
 
 ### Sistemas hospitalares (HBP)
 
@@ -52,25 +59,8 @@ Engenheiro de Computação (CESUPA) e Full Stack Developer no **Departamento de 
 | [**Portfólio**](https://github.com/ernestocosta/ernesto-costa-portfolio) | Meu site pessoal | TypeScript • React • Docker |
 | [**Breast Cancer MLP**](https://github.com/ernestocosta/breast-cancer-classification-mlp) | Classificação com MLP, Random Forest e SVM | Python • scikit-learn |
 
-### Números
+---
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ernestocosta&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ernestocosta&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ernestocosta&theme=tokyonight&hide_border=true" />
-</p>
-
-### Atividade
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ernestocosta/ernestocosta/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ernestocosta/ernestocosta/output/github-snake.svg" />
-  <img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/ernestocosta/ernestocosta/output/github-snake.svg" />
-</picture>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=110&section=footer" />
-</p>
+<p align="center"><sub>Ernesto Brito Costa · Belém, PA<br>
+<a href="https://ernestocosta.com">ernestocosta.com</a> · <a href="https://linkedin.com/in/ernestobritocosta">linkedin.com/in/ernestobritocosta</a><br>
+<a href="mailto:costaernesto710@gmail.com">costaernesto710@gmail.com</a></sub></p>
